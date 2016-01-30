@@ -14,6 +14,6 @@ The server will then process the object, decrypt and decode the data, and then r
 
 The client will then decrypt and decode the data to retrieve the original plaintext.
 
-The code is sloppy and not well commented; it is only meant as a proof of concept, which demonstrates that we can connect to a remote server, exchange objects containing encryption data, and successfully extract the original user data from such objects.
+The code is sloppy and not well commented; it is only meant as a proof of concept, which demonstrates that we can connect to a remote server, exchange objects containing encryption data, and successfully extract the original user data from such objects.  When the server sends the encrypted text back to the client, the encrypted data sent by the server is reported in the windows as being different than what the client receives, and I'm not really sure why this is, but the point is, it works...
 
 (January 29, 2016)
